@@ -18,7 +18,7 @@ Je mag geen stagelopen in de zomervakantie.
 Door ziekte of vakantie kan het wel eens zijn dat je stage wat langer duurt, hier houden we ook rekening mee in je BPV-overeenkomst. Als je meer dan twee weken uitloopt, neem dan contact op met de BPV-coördinator.
 
 
-## Termen:
+## Termen
 Praktijkopleider – aangewezen begeleiding bij het bedrijf.
 BPV-begeleider – aangewezen docent.
 BPV-student – de persoon die de stage loopt.
@@ -49,8 +49,8 @@ Voor deze stage moet je de volgende documenten opleveren:
 * Stageverslag, zie hiervoor het bijgevoegde document
 * Urenverantwoording, zie hiervoor het bijgevoegde document
  
-Eindstage
-Wanneer
+# Eindstage
+## Wanneer
 Deze stage loop je als al je punten van de puntenkaart zijn afgerond. De enige uitzondering is hierop de examens voor eventueel Nederlands, Engels en Rekenen, deze moeten zijn gepland.
 
 ## Doel
