@@ -1,0 +1,1 @@
+Vragen? Kom dan even langs! Foutje?! Mail Wouter even: [whezel@novacollege.nl](mailto:whezel@novacollege.nl)
