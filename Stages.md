@@ -1,0 +1,130 @@
+Bij de ICT Academie hebben we twee stages namelijk:
+* Oriënterende stage, 80 dagen/16 weken – Na het behalen van het eerste schooljaar
+* Eindstage, 100 dagen/20weken – Aan het einde van je studie
+
+# Ik ga op stage!
+Je gaat op stage na overleg met je SLB. Je zoekt in eerste instantie zelf een stageadres, dit kan je vinden op diverse sites (bijvoorbeeld https://stagemarkt.nl/). Ook kan je via je familie, vrienden of kennissen een stageplaats regelen. Je kan ook informeren bij je SLB. 
+
+Het bedrijf moet geaccrediteerd zijn. Dat wil zeggen: het moet een erkend leerbedrijf zijn voor jouw opleiding. Is het bedrijf dit niet, dan kan dit eventueel geregeld worden via onze BPV-coördinator. 
+
+# Algemeen
+Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt, deze documenten zijn afhankelijk van je crebo (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Magister en ook jouw SLB weet jou crebo. Let hier dus goed op.
+
+**Vakanties?** Dit in overleg met het bedrijf, schoolvakanties tellen niet mee! 
+Je mag geen stagelopen in de zomervakantie.
+
+**Ziek?** Dat kan gebeuren, in overleg met je stage bedrijf haal je de uren in.
+
+Door ziekte of vakantie kan het wel eens zijn dat je stage wat langer duurt, hier houden we ook rekening mee in je BPV-overeenkomst. Als je meer dan twee weken uitloopt, neem dan contact op met de BPV-coördinator.
+
+
+## Termen:
+Praktijkopleider – aangewezen begeleiding bij het bedrijf.
+BPV-begeleider – aangewezen docent.
+BPV-student – de persoon die de stage loopt.
+BPV-coördinator – Cor Reinieren – [creinieren@novacollege.nl](mailto:creinieren@novacollege.nl) .
+Accreditatie – het bedrijf is officieel een stageplaats en voldoet aan voorwaarden van de Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven (SBB).
+BPV-overeenkomst – het contract tussen student, bedrijf en school.
+
+ 
+# Oriënterende stage
+Voor deze stage is er geen opdracht vanuit school. 
+
+## Wanneer
+Deze stage loop je als je je 1e jaar hebt afgerond, je hebt dus 60 punten behaald op je puntenkaart.
+
+## Doel
+Het doel van deze stage is:
+* Ervaring
+* Arbeidsethos
+* Soft skills
+
+## Bezoeken
+Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je twee keer bezoeken:
+* Begin van je stage
+* Einde van je stage
+
+## Verplichtingen
+Voor deze stage moet je de volgende documenten opleveren:
+* Stageverslag, zie hiervoor het bijgevoegde document
+* Urenverantwoording, zie hiervoor het bijgevoegde document
+ 
+Eindstage
+Wanneer
+Deze stage loop je als al je punten van de puntenkaart zijn afgerond. De enige uitzondering is hierop de examens voor eventueel Nederlands, Engels en Rekenen, deze moeten zijn gepland.
+
+## Doel
+Het doel van deze stage is het opdoen van werkervaring en het behalen van je proeve.
+
+## Bezoeken
+Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezoeken:
+* Begin, waarbij uitleg gedaan wordt over de proeve
+* Midden, waarbij de tussentijdse beoordeling en de voortgang van de proeve wordt besproken
+* Eind, waarbij de proeve wordt afgerond aan de hand van de ingeleverde documenten
+
+
+## Verplichtingen
+Voor deze stage moet je de volgende documenten opleveren:
+* Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
+* Tussentijdse beoordeling & eindbeoordeling
+* Urenverantwoording
+* BPV Verslag – Zie hiervoor het bijgevoegde bestand
+
+
+
+ 
+# Voorbeeld email
+## Oriënterende stage
+Beste Student en praktijkopleider,
+
+Wat goed dat onze student bij jullie komt stagelopen. Hierbij wat algemene informatie over de stage en de bezoeken.
+
+Voor deze stage is er geen opdracht vanuit school. Het is belangrijk dat de student werkervaring op doet en daarbij ook de benodigde (soft) skills aanleert.
+
+In totaal zijn er 2 contactmomenten,
+1. Kennismaking
+2. Eindgesprek, eindbeoordeling
+
+Aan het einde van de stage lever je de volgende onderdelen in:
+* BPV-verslag
+* Urenverantwoording
+* Eindbeoordeling
+
+Met vriendelijke groet,
+<< BPV-begeleider >>
+
+
+ 
+## Eindstage
+Beste Student en praktijkopleider,
+ 
+Wat goed dat onze student bij jullie komt stagelopen. Hierbij wat algemene informatie over de stage en de bezoeken.
+ 
+In totaal zijn er 3 contactmomenten,
+1. Kennismaking, uitleg proeve, start proeve aanvraag.
+2. Tussentijdse beoordeling (zie bijlage).
+3. Eindgesprek en beoordeling.
+
+Na ons eerste gesprek lever je in:
+* Aanvraagformulier proeve
+* Een bijlage met daarin de ingevulde aanvraagformulieren voor de proeve.
+Zie document: PVB16 - Invulinstructie voor examenafspraken.pdf
+* PVB16 Examenafspraken document AO.docx
+
+Hiervan krijg je schriftelijk een bevestiging, dat het is goedgekeurd.
+
+ 
+Voor ons tweede gesprek lever je in:
+* Tussentijdse beoordeling, deze beoordeling doe je met je praktijkopleider.
+ 
+Voor ons derde gesprek lever je in:
+* Je proeve verslag, zie daarvoor de template (bijlage). De andere documenten in de zip die hierover gaan, maar je voor nu even negeren.
+
+In je proeve verslag zitten meestal de volgende onderdelen:
+Proeveverslag volgens template, programma van eisen, projectplan, functioneel ontwerp, testplan en acceptatietest.
+
+In deze periode maak je een afspraak voor je beoordeling, natuurlijk kan deze pas plaatsvinden na het inleveren van je proeve verslag.
+Aan het einde van je stage lever je de eindbeoordeling, urenverantwoording en het stageverslag in.
+ 
+Met vriendelijke groet,
+<< BPV-begeleider >>
