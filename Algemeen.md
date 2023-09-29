@@ -13,9 +13,11 @@ Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebr
 
 
 # Contactpersonen
-| Opleidingsmanager | Geralt Wolterbeek | gwolterbeek@novacollege.nl |
+| Rol | Persona | Contact |
 | ---- | ---- | ---- |
-| Nova College | Locatie Beverwijk | campusbeverwijk@novacollege.nl   023 - 5303000 |
+| Opleidingsmanager | Geralt Wolterbeek | gwolterbeek@novacollege.nl |
+| Nova College | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
+| | | 023-5303000 |
 
 
 
