@@ -4,6 +4,8 @@ Bij de ICT Academie gebruiken we diverse softwarepakketten. Deze software kan je
 # JetBrains
 JetBrains is de maker van diverse IDE’s, deze gebruiken we onder andere voor Java, C# en PHP. Als je een account aanmaakt via: https://www.jetbrains.com/community/education/#students en hierbij je Nova College email adres gebruikt kan je gratis alle software gebruiken. Deze licentie moet je wel jaarlijks vernieuwen.
 
+# Visual Studio
+Je mag gratis gebruik maken van de Enterprise en Proffesional editie van Visual Studio, meld je aan via: https://visualstudio.microsoft.com/dev-essentials/ met je Nova College email adres.
 
 # Microsoft Office
 Office kan je gratis downloaden via: https://portal.office.com/, hierbij kan je weer inloggen met je Nova College account en dan kan je gebruik maken van alle Officediensten, waaronder ook een bijna ongelimiteerde OneDrive voor je back-up.
