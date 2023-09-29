@@ -10,6 +10,8 @@ Je mag gratis gebruik maken van de Enterprise en Proffesional editie van Visual 
 # Microsoft Office
 Office kan je gratis downloaden via: https://portal.office.com/, hierbij kan je weer inloggen met je Nova College account en dan kan je gebruik maken van alle Officediensten, waaronder ook een bijna ongelimiteerde OneDrive voor je back-up.
 
+Access kan je downloaden via de OneDrive van [Wouter](https://novaportal-my.sharepoint.com/:u:/g/personal/hlw1404_novacollege_nl/Ef3n8kmtcPZItYnxK0of5pIBZS4eMPWdOX8iRz8VXHoQ-A?e=1igi5c)
+
 
 # Azure
 Je krijgt elke maand $100 dollar op je Azure account, hiermee kan je diverse virtuele services opzetten, denk hieraan bijvoorbeeld een webserver voor je domein. Gebruik hiervoor ook je Nova College email adres. https://azure.microsoft.com/nl-nl
