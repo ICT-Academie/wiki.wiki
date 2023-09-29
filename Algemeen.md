@@ -9,7 +9,7 @@ Ziek melden: https://www.novacollege.nl/contact/afwezigmelden/, daarnaast meld j
 # Netwerken
 Bij de ICT Academie hebben we ons eigen netwerk: ictacademie. Dit netwerk beheren we zelf en hierop hebben we meer vrijheden. Op deze locatie zijn de meeste lokalen aangesloten op ons eigen glasvezelnetwerk. Dit netwerk wordt wel door het Nova College beschermd hierbij maken we gebruik van Sentinel One. 
 
-Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebruik willen maken moet je na **na het verbinden** de volgende app installeren: https://novacollege.geteduroam.nl/app/, dit is voor een verhoogde veiligheid. 
+Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebruik willen maken moet je **na het verbinden** de volgende app installeren: https://novacollege.geteduroam.nl/app/, dit is voor een verhoogde veiligheid. 
 
 
 # Contactpersonen
