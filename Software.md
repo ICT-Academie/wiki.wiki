@@ -27,3 +27,6 @@ Je krijgt alle producten van AutoDesk gratis. Denk hier aan Fusion 360 en AutoCA
 
 # Unity
 Je mag gratis gebruikmaken van de Unity Engine. Meld je aan via: https://unity.com/products/unity-student hierbij gebruik je weer je Nova College email adres. Daarnaast moet je ook een foto maken van je schoolpas. Hierna krijg je toegang tot alle Unity onderdelen inclusief de leeromgeving.
+
+# VMWare
+Je mag gratis gebruikmaken van alle virtualisatie software van VMWare. Hiervoor moet je even contact opnemen met Peter Rong - prong@novacollege.nl
