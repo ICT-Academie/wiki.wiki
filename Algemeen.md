@@ -1,3 +1,12 @@
+# Readers
+De laatste versie van de readers in GitHub vindt je hier:
+
+- [HTML](https://github.com/ICT-Academie/readers/blob/main/dist/html.pdf)
+- [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
+- [Versie Beheer](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf)
+
+De readers die nog niet in de bovenstaande lijst staan, vindt je in Moodle.
+
 # Moodle
 We gebruiken Moodle voor onze cijfer registratie. Je kan inloggen op Moodle via je Nova College account. https://moodle.novacollege.nl
 
