@@ -1,5 +1,5 @@
 # Readers
-De laatste versie van de readers in GitHub vindt je hier:
+De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 
 - [HTML](https://github.com/ICT-Academie/readers/blob/main/dist/html.pdf)
 - [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
