@@ -4,6 +4,7 @@ De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 - [HTML](https://github.com/ICT-Academie/readers/blob/main/dist/html.pdf)
 - [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
 - [Versie Beheer](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf)
+- [SharpPhone](https://github.com/ICT-Academie/readers/blob/main/dist/sharpphone.pdf)
 
 De readers die nog niet in de bovenstaande lijst staan, vindt je in Moodle.
 
