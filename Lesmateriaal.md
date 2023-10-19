@@ -1,0 +1,13 @@
+# Readers
+De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
+
+- [Java](https://github.com/ICT-Academie/readers/blob/main/dist/java.pdf)
+- [HTML](https://github.com/ICT-Academie/readers/blob/main/dist/html.pdf)
+- [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
+- [Versie Beheer](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf)
+- [Programmeren Gevorderd C#](https://github.com/ICT-Academie/readers/blob/main/dist/programmeren_gevorderd_csharp.pdf)
+
+De readers die nog niet in de bovenstaande lijst staan, vindt je in Moodle.
+
+# Uitwerkingen
+De meeste opdrachten zijn op het internet te vinden. Op de GitHub pagina van [Wouter](https://github.com/wouter075) vind je de meeste uitwerkingen en voorbeelden. Doe er je voordeel mee!
