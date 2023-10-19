@@ -46,7 +46,7 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je twee keer bezo
 
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
-* Stageverslag, zie hiervoor het bijgevoegde document
+* BPV-verslag, zie hiervoor het![bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) document
 * Urenverantwoording, zie hiervoor het bijgevoegde document
  
 # Eindstage
@@ -68,7 +68,7 @@ Voor deze stage moet je de volgende documenten opleveren:
 * Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
 * Tussentijdse beoordeling & eindbeoordeling
 * Urenverantwoording
-* BPV Verslag – Zie hiervoor het bijgevoegde bestand
+* BPV-verslag – Zie hiervoor het bijgevoegde bestand
 
 
 
