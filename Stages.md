@@ -66,10 +66,12 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezo
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
 * Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
+  * Crebo:  [25604](files/stages/Verslagtemplate%2025604.docx)
 * Tussentijdse beoordeling & eindbeoordeling
 * Urenverantwoording
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
+**Let op: gebruik het juiste crebo!**
 
 
  
@@ -77,7 +79,7 @@ Voor deze stage moet je de volgende documenten opleveren:
 ## Oriënterende stage
 Beste Student en praktijkopleider,
 
-Wat goed dat onze student bij jullie komt stagelopen. Hierbij wat algemene informatie over de stage en de bezoeken.
+Wat goed dat onze student bij jullie komt stage lopen. Hierbij wat algemene informatie over de stage en de bezoeken.
 
 Voor deze stage is er geen opdracht vanuit school. Het is belangrijk dat de student werkervaring op doet en daarbij ook de benodigde (soft) skills aanleert.
 
