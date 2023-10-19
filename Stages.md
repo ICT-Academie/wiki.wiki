@@ -46,7 +46,7 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je twee keer bezo
 
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
-* BPV-verslag, zie hiervoor het![bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) document
+* BPV-verslag, zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) document
 * Urenverantwoording, zie hiervoor het bijgevoegde document
  
 # Eindstage
@@ -68,7 +68,7 @@ Voor deze stage moet je de volgende documenten opleveren:
 * Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
 * Tussentijdse beoordeling & eindbeoordeling
 * Urenverantwoording
-* BPV-verslag – Zie hiervoor het bijgevoegde bestand
+* BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
 
 
@@ -124,7 +124,7 @@ In je proeve verslag zitten meestal de volgende onderdelen:
 Proeveverslag volgens template, programma van eisen, projectplan, functioneel ontwerp, testplan en acceptatietest.
 
 In deze periode maak je een afspraak voor je beoordeling, natuurlijk kan deze pas plaatsvinden na het inleveren van je proeve verslag.
-Aan het einde van je stage lever je de eindbeoordeling, urenverantwoording en het stageverslag in.
+Aan het einde van je stage lever je de eindbeoordeling, urenverantwoording en het BPV-verslag in.
  
 Met vriendelijke groet,
 << BPV-begeleider >>
