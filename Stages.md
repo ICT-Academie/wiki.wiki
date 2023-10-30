@@ -46,8 +46,8 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je twee keer bezo
 
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
-* BPV-verslag, zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) document
-* Urenverantwoording, zie hiervoor het bijgevoegde document
+* BPV-verslag - zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) document
+* Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
  
 # Eindstage
 ## Wanneer
@@ -68,7 +68,7 @@ Voor deze stage moet je de volgende documenten opleveren:
 * Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
   * Crebo:  [25604](files/stages/Verslagtemplate%2025604.docx)
 * Tussentijdse beoordeling & eindbeoordeling
-* Urenverantwoording
+* Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
 **Let op: gebruik het juiste crebo!**
