@@ -4,6 +4,7 @@ De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 ## Leerjaar 1
 - [Java](https://github.com/ICT-Academie/readers/blob/main/dist/java.pdf)
 - [HTML](https://github.com/ICT-Academie/readers/blob/main/dist/html.pdf)
+- [Database Basisbegrippen](https://github.com/ICT-Academie/readers/blob/main/dist/db-basisbegrippen.pdf)
 - [Versie Beheer](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf)
 - [Programmeren Gevorderd C#](https://github.com/ICT-Academie/readers/blob/main/dist/programmeren_gevorderd_csharp.pdf)
 
