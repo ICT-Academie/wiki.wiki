@@ -65,8 +65,11 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezo
 
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
-* Proeve van Bekwaamheid verslag – Zie hiervoor het bijgevoegde bestand
-  * Crebo:  [25604](files/stages/Verslagtemplate%2025604.docx)
+* Aanvraagformulier / Examenafspraken - Proeve van Bekwaamheid
+  * Aanvraagformulier: [25604](files/stages/Aanvraagformulier%20PVB%20EP%20N4%20Software%20developer%2025604.pdf)
+  * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx)
+* Proeve van Bekwaamheid verslag
+  * Template:  [25604](files/stages/Verslagtemplate%2025604.docx)
 * Tussentijdse beoordeling & eindbeoordeling
 * Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
