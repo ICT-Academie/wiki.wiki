@@ -70,7 +70,7 @@ Voor deze stage moet je de volgende documenten opleveren:
   * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx)
 * Proeve van Bekwaamheid verslag
   * Template:  [25604](files/stages/Verslagtemplate%2025604.docx)
-* Tussentijdse beoordeling & eindbeoordeling
+* Tussentijdse beoordeling & eindbeoordeling - [formulier](files/stages/BeoordelingBPV_N4_02.pdf)
 * Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
