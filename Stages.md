@@ -93,9 +93,10 @@ In totaal zijn er 2 contactmomenten,
 2. Eindgesprek, eindbeoordeling
 
 Aan het einde van de stage lever je de volgende onderdelen in:
-* BPV-verslag
-* Urenverantwoording
-* Eindbeoordeling
+* BPV-verslag.
+* Urenverantwoording.
+* Eindbeoordeling.
+
 Zie hiervoor de documenten in de bijlage of de [wiki](https://github.com/ICT-Academie/wiki/wiki/Stages#verplichtingen).
 
 Met vriendelijke groet,
