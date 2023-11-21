@@ -96,6 +96,7 @@ Aan het einde van de stage lever je de volgende onderdelen in:
 * BPV-verslag
 * Urenverantwoording
 * Eindbeoordeling
+Zie hiervoor de documenten in de bijlage of de [wiki](https://github.com/ICT-Academie/wiki/wiki/Stages#verplichtingen).
 
 Met vriendelijke groet,
 << BPV-begeleider >>
@@ -113,10 +114,9 @@ In totaal zijn er 3 contactmomenten,
 3. Eindgesprek en beoordeling.
 
 Na ons eerste gesprek lever je in:
-* Aanvraagformulier proeve
-* Een bijlage met daarin de ingevulde aanvraagformulieren voor de proeve.
-Zie document: PVB16 - Invulinstructie voor examenafspraken.pdf
-* PVB16 Examenafspraken document AO.docx
+* Aanvraagformulier proeve.
+* Examenafspraken proeve.
+Zie hiervoor de documenten in de bijlage of de [wiki](https://github.com/ICT-Academie/wiki/wiki/Stages#verplichtingen-1).
 
 Hiervan krijg je schriftelijk een bevestiging, dat het is goedgekeurd.
 
