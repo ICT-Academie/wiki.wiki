@@ -2,6 +2,11 @@ Bij de ICT Academie hebben we twee stages namelijk:
 * Oriënterende stage, 80 dagen/16 weken – Na het behalen van het eerste schooljaar
 * Eindstage, 100 dagen/20weken – Aan het einde van je studie
 
+# Belangrijk!
+Communicatie is heel belangrijk. Zorg er voor dat alle partijen op de hoogte zijn van je stage. Dit betekend; je SLB en de BPV-coördinator! Zijn deze twee niet op de hoogte en ben je toch op stage kunnen we je stage afbreken en heb je de uren voor niets gelopen. 
+
+**Zorg er dus voor dat alle partijen op de hoogte zijn!**
+
 # Ik ga op stage!
 Je gaat op stage na overleg met je SLB. Je zoekt in eerste instantie zelf een stageadres, dit kan je vinden op diverse sites (bijvoorbeeld https://stagemarkt.nl/). Ook kan je via je familie, vrienden of kennissen een stageplaats regelen. Je kan ook informeren bij je SLB. 
 
