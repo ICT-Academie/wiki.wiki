@@ -34,7 +34,9 @@ Voordat we gaan snijden moeten we wat voorbereidingen treffen. Het stappenplan s
 4. Schoonmaken van de spiegel, draai de twee zilveren schroeven op de kop van laser los.
    ![](files/hardware/laser/stap4.jpg)
 5. Pak een nieuw doekje en bevochtig deze met de spray.
+   ![](files/hardware/laser/stap5.jpg)
 6. Pak de spiegel van de kop af en maak deze voorzichtig schoon met het doekje.
+   ![](files/hardware/laser/stap6_a.jpg | width=200) ![](files/hardware/laser/stap6_b.jpg | width=200)
 7. Plaats direct de spiegel terug en schroef deze vast.
 8. Draai de buis onder de spiegel los
 9. Verwijder de lens
