@@ -19,7 +19,7 @@ Je kan in diverse programma's tekeningen maken voor het lasersnijden, gebruik hi
 | Graveren Snel | 0         | Groen | 0,255,0    |
 
 Gebruik je AutoCAD? Maak dan gebruik van het
-basisbestand voor [AutoCAD](files/hardware/basisbestand%20lasersnijden.dwg). Let hierbij wel op dat je op de juiste laag tekent.
+basisbestand voor [AutoCAD](files/hardware/laser/basisbestand%20lasersnijden.dwg). Let hierbij wel op dat je op de juiste laag tekent.
 
 ---
 ## Stappenplan lasersnijden
@@ -28,8 +28,11 @@ basisbestand voor [AutoCAD](files/hardware/basisbestand%20lasersnijden.dwg). Let
 Voordat we gaan snijden moeten we wat voorbereidingen treffen. Het stappenplan staat hieronder.
 1. Stel de machine in werking door het schakelblok op de machine op aan te zetten.
 2. Schakel de lasersnijder in door de sleutel om te draaien.
+   ![](files/hardware/laser/stap2.jpg)
+
 3. Controleer het bord of de spiegels en de lens vandaag al zijn schoongemaakt, is dit **wel** het geval? Ga dan door met stap X.
-4. Schoonmaken van de spiegel, draai de twee schroeven op de kop van laser los.
+4. Schoonmaken van de spiegel, draai de twee zilveren schroeven op de kop van laser los.
+   ![](files/hardware/laser/stap4.jpg)
 5. Pak een nieuw doekje en bevochtig deze met de spray.
 6. Pak de spiegel van de kop af en maak deze voorzichtig schoon met het doekje.
 7. Plaats direct de spiegel terug en schroef deze vast.
