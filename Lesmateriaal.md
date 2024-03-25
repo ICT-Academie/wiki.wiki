@@ -16,3 +16,6 @@ De readers die nog niet in de bovenstaande lijst staan, vindt je in Moodle.
 
 # Uitwerkingen
 De meeste opdrachten zijn op het internet te vinden. Op de GitHub pagina van [Wouter](https://github.com/wouter075) vind je de meeste uitwerkingen en voorbeelden. Doe er je voordeel mee!
+
+# Benodigdheden
+Voor PHP heb je het kaartendeck nodig. Deze kan je [hier](files/lesmateriaal/php/kaarten.zip) downloaden.
