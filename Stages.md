@@ -3,24 +3,24 @@ Bij de ICT Academie hebben we twee stages namelijk:
 * Eindstage, 100 dagen/20weken – Aan het einde van je studie
 
 # Belangrijk!
-Communicatie is heel belangrijk. Zorg er voor dat alle partijen op de hoogte zijn van je stage. Dit betekend; je SLB en de BPV-coördinator! Zijn deze twee niet op de hoogte en ben je toch op stage kunnen we je stage afbreken en heb je de uren voor niets gelopen. 
+Communicatie is heel belangrijk. Zorg er voor dat alle partijen op de hoogte zijn van je stage. Dit betekend; je SLB en de BPV-coördinator! Zijn deze twee niet op de hoogte en ben je toch op stage, dan kunnen we je stage afbreken en heb je de uren voor niets gelopen. 
 
 **Zorg er dus voor dat alle partijen op de hoogte zijn!**
 
 # Ik ga op stage!
-Je gaat op stage na overleg met je SLB. Je zoekt in eerste instantie zelf een stageadres, dit kan je vinden op diverse sites (bijvoorbeeld https://stagemarkt.nl/). Ook kan je via je familie, vrienden of kennissen een stageplaats regelen. Je kan ook informeren bij je SLB. 
+Je gaat op stage na overleg met je SLB. Je zoekt in eerste instantie zelf een stageadres. Dit kan je vinden op diverse sites (bijvoorbeeld https://stagemarkt.nl/). Ook kan je via je familie, vrienden of kennissen een stageplaats regelen. Je kan ook informeren bij je SLB. 
 
 Het bedrijf moet geaccrediteerd zijn. Dat wil zeggen: het moet een erkend leerbedrijf zijn voor jouw opleiding. Is het bedrijf dit niet, dan kan dit eventueel geregeld worden via onze BPV-coördinator. 
 
 # Algemeen
-Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt, deze documenten zijn afhankelijk van je crebo (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Magister en ook jouw SLB weet jou crebo. Let hier dus goed op.
+Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt. Deze documenten zijn afhankelijk van jouw CREBO (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Magister en ook jouw SLB weet dat CREBO. Let hier dus goed op!
 
-**Vakanties?** Dit in overleg met het bedrijf, schoolvakanties tellen niet mee! 
+**Vakanties?** Dit in overleg met het bedrijf. Schoolvakanties tellen niet mee! 
 Je mag geen stage lopen in de zomervakantie.
 
-**Ziek?** Dat kan gebeuren, in overleg met je stage bedrijf haal je de uren in.
+**Ziek?** Dat kan gebeuren, in overleg met je stage-bedrijf haal je de uren in.
 
-Door ziekte of vakantie kan het wel eens zijn dat je stage wat langer duurt, hier houden we ook rekening mee in je BPV-overeenkomst. Als je meer dan twee weken uitloopt, neem dan contact op met de BPV-coördinator.
+Door ziekte of vakantie kan het wel eens zijn dat de stage wat langer duurt. Hier houden we ook rekening mee in de BPV-overeenkomst. Als je meer dan twee weken uitloopt, neem dan contact op met de BPV-coördinator.
 
 
 ## Termen
@@ -58,7 +58,7 @@ Voor deze stage moet je de volgende documenten opleveren:
  
 # Eindstage
 ## Wanneer
-Deze stage loop je als al je punten van de puntenkaart zijn afgerond. De enige uitzondering is hierop de examens voor eventueel Nederlands, Engels en Rekenen, deze moeten zijn gepland.
+Deze stage loop je als al jouw punten van de puntenkaart zijn afgerond. De enige uitzondering is hierop de examens voor eventueel Nederlands, Engels en Rekenen. Deze moeten zijn gepland.
 
 ## Doel
 Het doel van deze stage is het opdoen van werkervaring en het behalen van je proeve.
@@ -87,7 +87,7 @@ Voor deze stage moet je de volgende documenten opleveren:
  
 # Voorbeeld email
 ## Oriënterende stage
-Beste Student en praktijkopleider,
+Beste student en praktijkopleider,
 
 Wat goed dat onze student bij jullie komt stage lopen. Hierbij wat algemene informatie over de stage en de bezoeken.
 
@@ -110,7 +110,7 @@ Met vriendelijke groet,
 
  
 ## Eindstage
-Beste Student en praktijkopleider,
+Beste student en praktijkopleider,
  
 Wat goed dat onze student bij jullie komt stagelopen. Hierbij wat algemene informatie over de stage en de bezoeken.
  
@@ -131,12 +131,12 @@ Voor ons tweede gesprek lever je in:
 * Tussentijdse beoordeling, deze beoordeling doe je met je praktijkopleider.
  
 Voor ons derde gesprek lever je in:
-* Je proeve verslag, zie daarvoor de template (bijlage). De andere documenten in de zip die hierover gaan, maar je voor nu even negeren.
+* Je proeve-verslag, zie daarvoor de template (bijlage). De andere documenten in de zip die hierover gaan, maar je voor nu even negeren.
 
-In je proeve verslag zitten meestal de volgende onderdelen:
-Proeveverslag volgens template, programma van eisen, projectplan, functioneel ontwerp, testplan en acceptatietest.
+In je proeve-verslag zitten meestal de volgende onderdelen:
+Proeve-verslag volgens template, programma van eisen, projectplan, functioneel ontwerp, testplan en acceptatietest.
 
-In deze periode maak je een afspraak voor je beoordeling, natuurlijk kan deze pas plaatsvinden na het inleveren van je proeve verslag.
+In deze periode maak je een afspraak voor je beoordeling, natuurlijk kan deze pas plaatsvinden na het inleveren van je proeve-verslag.
 Aan het einde van je stage lever je de eindbeoordeling, urenverantwoording en het BPV-verslag in.
  
 Met vriendelijke groet,
