@@ -16,25 +16,25 @@ Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebr
 
 
 # Contactpersonen
-| Rol | Persona | Contact |
-| ---- | ---- | ---- |
-| Opleidingsmanager | Tjester Garst | tgarst@novacollege.nl |
-| Nova College | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
-|    |    | 023-5303000 |
-| BPV Begeleider | Cor Reinieren | creinieren@novacollege.nl |
-| Pluspunt | Luit Dijk | ldijk@novacollege.nl |
-| Calamiteitennummer | Nova College | 023-5303033 |
+| Rol                | Persona           | Contact                        |
+|--------------------|-------------------|--------------------------------|
+| Opleidingsmanager  | Tjester Garst     | tgarst@novacollege.nl          |
+| Nova College       | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
+|                    |                   | 023-5303000                    |
+| BPV-coördinator    | Cor Reinieren     | creinieren@novacollege.nl      |
+| Pluspunt           | Luit Dijk         | ldijk@novacollege.nl           |
+| Calamiteitennummer | Nova College      | 023-5303033                    |
 
 
 # Lokalen
-| Lokaal | Opleiding | Functie |
-| ---- | ---- | ---- |
-| F005 | Alle | Innovatie lab |
-| F007 | Niveau 2 | Praktijkruimte |
-| F113 | Alle | Theorielokaal |
-| E107 | Niveau 2 - alle | Theorielokaal |
-| E108 | Alle | Theorielokaal |
-| E112 | Niveau 3 | Lokaal |
-| E116 | Expert System and Devices | Lokaal |
-| E210 | SMART | Lokaal |
-| E212 | Software Developer | Lokaal |
+| Lokaal | Opleiding                 | Functie        |
+|--------|---------------------------|----------------|
+| F005   | Alle                      | Innovatie lab  |
+| F007   | Niveau 2                  | Praktijkruimte |
+| F113   | Alle                      | Theorielokaal  |
+| E107   | Niveau 2 - alle           | Theorielokaal  |
+| E108   | Alle                      | Theorielokaal  |
+| E112   | Niveau 3                  | Lokaal         |
+| E116   | Expert System and Devices | Lokaal         |
+| E210   | SMART                     | Lokaal         |
+| E212   | Software Developer        | Lokaal         |
