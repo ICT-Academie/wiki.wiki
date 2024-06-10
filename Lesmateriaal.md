@@ -11,6 +11,9 @@ De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 ## Leerjaar 2
 - [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
 
+## Algemeen
+- [C# Resource Reader](https://github.com/ICT-Academie/readers/blob/main/dist/csharp_resource_reader.pdf)
+
 
 De readers die nog niet in de bovenstaande lijst staan, vindt je in Moodle.
 
