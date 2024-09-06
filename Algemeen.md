@@ -21,7 +21,7 @@ Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebr
 | Opleidingsmanager  | Tjester Garst     | tgarst@novacollege.nl          |
 | Nova College       | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
 |                    |                   | 023-5303000                    |
-| BPV-coördinator    | Cor Reinieren     | creinieren@novacollege.nl      |
+| BPV-coördinator    | Theo Tromp        | ttromp@novacollege.nl          |
 | Pluspunt           | Luit Dijk         | ldijk@novacollege.nl           |
 | Calamiteitennummer | Nova College      | 023-5303033                    |
 
