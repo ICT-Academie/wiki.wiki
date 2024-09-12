@@ -1,5 +1,5 @@
 Bij de ICT Academie hebben we twee stages namelijk:
-* Oriënterende stage, 80 dagen/16 weken – Na het behalen van het eerste schooljaar
+* Blokstage, 80 dagen/16 weken – Na het behalen van het eerste schooljaar
 * Eindstage, 100 dagen/20weken – Aan het einde van je studie
 
 # Belangrijk!
@@ -34,7 +34,7 @@ Door ziekte of vakantie kan het wel eens zijn dat de stage wat langer duurt. Hie
 | BPV-overeenkomst | het contract tussen student, bedrijf en school                                                                                           |
 
  
-# Oriënterende stage
+# Blokstage
 Voor deze stage is er geen opdracht vanuit school. 
 
 ## Wanneer
@@ -86,7 +86,7 @@ Voor deze stage moet je de volgende documenten opleveren:
 
  
 # Voorbeeld email
-## Oriënterende stage
+## Blokstage
 Beste student en praktijkopleider,
 
 Wat goed dat onze student bij jullie komt stage lopen. Hierbij wat algemene informatie over de stage en de bezoeken.
