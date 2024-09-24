@@ -29,7 +29,7 @@ Door ziekte of vakantie kan het wel eens zijn dat de stage wat langer duurt. Hie
 | Praktijkopleider | aangewezen begeleiding bij het bedrijf                                                                                                   |
 | BPV-begeleider   | aangewezen docent                                                                                                                        |
 | BPV-student      | de persoon die de stage loopt                                                                                                            |
-| BPV-coördinator  | Cor Reinieren – [creinieren@novacollege.nl](mailto:creinieren@novacollege.nl)                                                            |
+| BPV-coördinator  | Theo Tromp – [ttromp@novacollege.nl](mailto:ttromp@novacollege.nl)                                                            |
 | Accreditatie     | het bedrijf is officieel een stageplaats en voldoet aan voorwaarden van de Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven (SBB) |
 | BPV-overeenkomst | het contract tussen student, bedrijf en school                                                                                           |
 
