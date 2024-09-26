@@ -24,3 +24,7 @@ De meeste opdrachten zijn op het internet te vinden. Op de GitHub pagina van [Wo
 
 # Benodigdheden
 Voor PHP heb je het kaartendeck nodig. Deze kan je [hier](files/lesmateriaal/php/kaarten.zip) downloaden.
+
+# Resources
+## Database Basisbegrippen
+- [Learn Basic SQL in 15 minutes](https://www.youtube.com/watch?v=kbKty5ZVKMY)
