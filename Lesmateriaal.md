@@ -14,7 +14,7 @@ De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 ## Leerjaar 2
 - [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
 - [Normaliseren](files/reader/Normaliseren%20-%20Theorie.pdf) - [Opdrachten](files/reader/Normaliseren%20-%20Opdrachten.pdf) - [Cheatsheet](files/reader/Normaliseren%20-%20Cheatsheet.pdf)
-
+> Om de twee opdrachten bij je docent langsgaan, dit om te voorkomen dat je **al** je werk opnieuw moet doen.
 ## Algemeen
 - [C# Resource Reader](https://github.com/ICT-Academie/readers/blob/main/dist/csharp_resource_reader.pdf)
 
