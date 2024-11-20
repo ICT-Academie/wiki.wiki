@@ -18,7 +18,7 @@ De laatste versie van de readers (het lesmateriaal) in GitHub vindt je hier:
 - [JavaScript](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)
 - [Normaliseren](files/reader/Normaliseren%20-%20Theorie.pdf) - [Opdrachten](files/reader/Normaliseren%20-%20Opdrachten.pdf) - [Cheatsheet](files/reader/Normaliseren%20-%20Cheatsheet.pdf)
   > Om de twee opdrachten bij je docent langsgaan, dit om te voorkomen dat je **al** je werk opnieuw moet doen.
-  - [SQL 2](files/reader/SQL2%20-%20Reader.pdf) - [Database](files/lesmateriaal/sql2/SQL2%20-%20dbBoeken.sql)
+- [SQL 2](files/reader/SQL2%20-%20Reader.pdf) - [Database](files/lesmateriaal/sql2/SQL2%20-%20dbBoeken.sql)
   > Voordat je begint met deze opdrachten moet je **Normaliseren** afgerond hebben.
 
 ## Algemeen
