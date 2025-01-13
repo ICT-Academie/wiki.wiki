@@ -10,10 +10,12 @@ Communicatie is heel belangrijk. Zorg er voor dat alle partijen op de hoogte zij
 # Ik ga op stage!
 Je gaat op stage na overleg met je SLB. Je zoekt in eerste instantie zelf een stageadres. Dit kan je vinden op diverse sites (bijvoorbeeld https://stagemarkt.nl/). Ook kan je via je familie, vrienden of kennissen een stageplaats regelen. Je kan ook informeren bij je SLB. 
 
-Het bedrijf moet geaccrediteerd zijn. Dat wil zeggen: het moet een erkend leerbedrijf zijn voor jouw opleiding. Is het bedrijf dit niet, dan kan dit eventueel geregeld worden via onze BPV-coördinator. 
+Het bedrijf moet geaccrediteerd zijn. Dat wil zeggen: het moet een erkend leerbedrijf zijn voor jouw opleiding. Is het bedrijf dit niet, dan kan dit eventueel geregeld worden via onze BPV-coördinator.
 
 # Algemeen
-Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt. Deze documenten zijn afhankelijk van jouw CREBO (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Magister en ook jouw SLB weet dat CREBO. Let hier dus goed op!
+Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt. Deze documenten zijn afhankelijk van jouw CREBO (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Osiris en ook jouw SLB weet dat CREBO. Let hier dus goed op!
+
+Voor elke stage moet het volgende formulier worden ingevuld: [BPV invulformulier](files/stages/BPV%20invulformulier.docx), in dit formulier vul je alle gegevens in. Houdt rekening met een einddatum + 2 weken, dit in geval van ziekte en/of vakantie. 
 
 **Vakanties?** Dit in overleg met het bedrijf. Schoolvakanties tellen niet mee! 
 Je mag geen stage lopen in de zomervakantie.
@@ -21,7 +23,6 @@ Je mag geen stage lopen in de zomervakantie.
 **Ziek?** Dat kan gebeuren, in overleg met je stage-bedrijf haal je de uren in.
 
 Door ziekte of vakantie kan het wel eens zijn dat de stage wat langer duurt. Hier houden we ook rekening mee in de BPV-overeenkomst. Als je meer dan twee weken uitloopt, neem dan contact op met de BPV-coördinator.
-
 
 ## Termen
 | Term             | Betekenis                                                                                                                                |
