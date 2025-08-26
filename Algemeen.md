@@ -1,5 +1,5 @@
-# Moodle
-We gebruiken MijnPuntenkaart voor onze cijfer registratie. Zie hiervoor: https://mijnpuntenkaart.nl
+# MijnPuntenkaart
+We gebruiken MijnPuntenkaart voor onze cijferregistratie. Zie hiervoor: https://mijnpuntenkaart.nl
 
 # Rooster
 Zie https://nova.myx.nl/ voor het rooster. Het kan zijn dat het niet klopt met Magister. De lessen gaan **altijd** door, twijfel je? Neem dan contact op met je docent. 
@@ -16,15 +16,16 @@ Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebr
 
 
 # Contactpersonen
-| Rol                | Persona           | Contact                        |
-|--------------------|-------------------|--------------------------------|
-| Opleidingsmanager  | Marja Hellemons     | mhellemons@novacollege.nl          |
-|                    | Liesanne Kollaard - Bosman | lbosman@novacollege.nl |
-| Nova College       | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
-|                    |                   | 023-5303000                    |
-| BPV-coördinator    | Theo Tromp        | ttromp@novacollege.nl          |
-| Pluspunt           | Luit Dijk         | ldijk@novacollege.nl           |
-| Calamiteitennummer | Nova College      | 023-5303033                    |
+| Rol                | Persona                    | Contact                         |
+|--------------------|----------------------------|---------------------------------|
+| Opleidingsmanager  | Marja Hellemons            | mhellemons@novacollege.nl       |
+|                    | Liesanne Kollaard - Bosman | lbosman@novacollege.nl          |
+| Nova College       | Locatie Beverwijk          | campusbeverwijk@novacollege.nl  |
+|                    |                            | 023-5303000                     |
+| BPV-coördinator    | Theo Tromp                 | ttromp@novacollege.nl           |
+| Pluspunt           | Luit Dijk                  | ldijk@novacollege.nl            |
+|                    | Dewi Langerak - Pekel      | dpekel@novacollege.nl           |
+| Calamiteitennummer | Nova College               | 023-5303033                     |
 
 
 # Lokalen
