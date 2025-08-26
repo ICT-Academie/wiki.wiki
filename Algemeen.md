@@ -1,5 +1,5 @@
 # Moodle
-We gebruiken Moodle voor onze cijfer registratie. Je kan inloggen op Moodle via je Nova College account. https://moodle.novacollege.nl
+We gebruiken MijnPuntenkaart voor onze cijfer registratie. Zie hiervoor: https://mijnpuntenkaart.nl
 
 # Rooster
 Zie https://nova.myx.nl/ voor het rooster. Het kan zijn dat het niet klopt met Magister. De lessen gaan **altijd** door, twijfel je? Neem dan contact op met je docent. 
@@ -18,7 +18,8 @@ Daarnaast kan je ook gebruikmaken van het EDURoam netwerk. Mocht je hiervan gebr
 # Contactpersonen
 | Rol                | Persona           | Contact                        |
 |--------------------|-------------------|--------------------------------|
-| Opleidingsmanager  | Tjester Garst     | tgarst@novacollege.nl          |
+| Opleidingsmanager  | Marja Hellemons     | mhellemons@novacollege.nl          |
+|                    | Liesanne Kollaard - Bosman | lbosman@novacollege.nl |
 | Nova College       | Locatie Beverwijk | campusbeverwijk@novacollege.nl |
 |                    |                   | 023-5303000                    |
 | BPV-coördinator    | Theo Tromp        | ttromp@novacollege.nl          |
