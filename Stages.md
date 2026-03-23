@@ -15,7 +15,7 @@ Het bedrijf moet geaccrediteerd zijn. Dat wil zeggen: het moet een erkend leerbe
 # Algemeen
 Bij het beginnen van je stage is het belangrijk dat je de juiste documenten hebt. Deze documenten zijn afhankelijk van jouw CREBO (Centraal Register Beroepsopleidingen) nummer. Dit nummer staat in Osiris en ook jouw SLB weet dat CREBO. Let hier dus goed op!
 
-Voor elke stage moet het volgende formulier worden ingevuld: [BPV invulformulier](files/stages/BPV%20invulformulier.docx), in dit formulier vul je alle gegevens in. Houdt rekening met een einddatum + 2 weken, dit in geval van ziekte en/of vakantie. 
+Voor elke stage moet er een zaak worden gestart in Osiris. Dit doe je door naar https://student.novacollege.nl te gaan en een nieuwe zaak BPV te starten. In dit formulier vul je alle gegevens in. Houdt rekening met een einddatum + 2 weken, dit in geval van ziekte en/of vakantie. 
 
 **Vakanties?** Dit in overleg met het bedrijf. Schoolvakanties tellen niet mee! 
 Je mag geen stage lopen in de zomervakantie.
@@ -76,10 +76,10 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezo
 Voor deze stage moet je de volgende documenten opleveren:
 * Aanvraagformulier / Examenafspraken - Proeve van Bekwaamheid
   * Aanvraagformulier: [25604](files/stages/Aanvraagformulier%20PVB%20EP%20N4%20Software%20developer%2025604.pdf)
-  * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx)
+  * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx), [25998](files/stages/Examenafspraken%2025998.docx)
 * Proeve van Bekwaamheid verslag
-  * Template:  [25604](files/stages/Verslagtemplate%2025604.docx)
-* Tussentijdse beoordeling & eindbeoordeling - [formulier](files/stages/BeoordelingBPV_N4_02.pdf)
+  * Template:  [25604](files/stages/Verslagtemplate%2025604.docx), [25998](files/stages/Verslagtemplate%2025998.docx)
+* Tussentijdse beoordeling & eindbeoordeling - [25604](files/stages/BeoordelingBPV_N4_02.pdf), [25998](files/stages/BeoordelingBPV%2025998.pdf)
 * Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
