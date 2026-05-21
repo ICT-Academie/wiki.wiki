@@ -1,15 +1,14 @@
 <table>
 <tr>
-<th align="center">
-<img width="441" height="1">
+<th align="center" width="500px">
 <p> 
 <small>
 EXAMPLE TEXT
 </small>
 </p>
 </th>
-<th align="center">
-<img width="441" height="1">
+<th align="center" width="500px">
+
 <p> 
 <small>
 EXAMPLE TEXT
@@ -28,12 +27,12 @@ EXAMPLE TEXT
     }
   ]
 }
-\```
+```
   
 </td>
 <td>
 <!-- REMOVE THE BACKSLASHES -->
-\```jsonc
+```jsonc
 {
   "foo": [
     {
