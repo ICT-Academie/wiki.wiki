@@ -1,55 +1,16 @@
 <table>
 <tr>
-<th align="center" width="500px">
-<p> 
-<small>
-EXAMPLE TEXT
-</small>
-</p>
+<th align="center" width="500px">Kolom #1
 </th>
-<th align="center" width="500px">
-
-<p> 
-<small>
-EXAMPLE TEXT
-</small>
-</p>
+<th align="center" width="500px">Kolom #2
 </th>
 </tr>
 <tr>
 <td>
-<!-- REMOVE THE BACKSLASHES -->
-```jsonc
-{
-  "foo": [
-    {
-      "bar": "hello world"
-    }
-  ]
-}
-```
-  
+Tekst 1
 </td>
 <td>
-<!-- REMOVE THE BACKSLASHES -->
-```jsonc
-{
-  "foo": [
-    {
-      "bar": "hello world"
-    }
-  ]
-}
-```
-  
-</td>
-</tr>
-<tr>
-<td align="center">
-Column 1
-</td>
-<td align="center">
-Column 2
+Tekst 1  
 </td>
 </tr>
 </table>
