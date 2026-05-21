@@ -1,7 +1,3 @@
-# WIP
-
-
-
 # Leerjaar 1
 Leerjaar 1 staat in het teken van oriënteren binnen software development en de basisvaardigheden ontwikkelen van een IT-professional. Dit leerjaar is onderverdeeld in 4 thema's.
 
@@ -51,12 +47,6 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
   </thead>
   <tbody>
     <tr>
-      <td>Python Basis</td>
-      <td></td>
-      <td>–</td>
-      <td>–</td>
-    </tr>
-    <tr>
       <td>Programmeren Basis</td>
       <td></td>
       <td>
@@ -65,6 +55,20 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
         </a>
       </td>
       <td>–</td>
+    </tr>
+    <tr>
+      <td>Programmeren Gevorderd</td>
+      <td></td>
+      <td>
+        <a href="https://github.com/ICT-Academie/SharpPhone/tree/gevorderd">
+          SharpPhone
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/ICT-Academie/SharpPhone-docent/tree/gevorderd">
+          SharpPhone-Docent
+        </a>
+      </td>
     </tr>
     <tr>
       <td>SQL 1</td>
@@ -106,6 +110,12 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
       </td>
       <td>–</td>
     </tr>
+<tr>
+      <td>Python Basis</td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+    </tr>
     <tr>
       <td>Python Verdieping</td>
       <td></td>
@@ -115,20 +125,6 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
         </a>
       </td>
       <td>–</td>
-    </tr>
-    <tr>
-      <td>Programmeren Gevorderd</td>
-      <td></td>
-      <td>
-        <a href="https://github.com/ICT-Academie/SharpPhone/tree/gevorderd">
-          SharpPhone
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/ICT-Academie/SharpPhone-docent/tree/gevorderd">
-          SharpPhone-Docent
-        </a>
-      </td>
     </tr>
     <tr>
       <td>Thema project: web applicaties bouwen</td>
@@ -202,11 +198,25 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
     <tr>
       <td>Loopbaan en Burgerschap</td>
       <td></td>
-      <td>
-        <a href="https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf">
-          Reader
-        </a>
-      </td>
+      <td></td>
+      <td>–</td>
+    </tr>
+<tr>
+      <td>Nederlands</td>
+      <td></td>
+      <td></td>
+      <td>–</td>
+    </tr>
+<tr>
+      <td>Engels</td>
+      <td></td>
+      <td></td>
+      <td>–</td>
+    </tr>
+<tr>
+      <td>Rekenen</td>
+      <td></td>
+      <td></td>
       <td>–</td>
     </tr>
   </tbody>
@@ -290,7 +300,11 @@ Leerjaar 2 staat in het teken van professionalisering: studenten leren omgaan me
     </tr>
     <tr>
       <td>Front-end Development</td>
-      <td></td>
+      <td>   
+
+<br>     
+• Optie: Keuzedeel - Front-end development
+        <br></td>
       <td>
         <a href="files/reader/Front-End%20Development.pdf">
           Front-end Development
@@ -329,6 +343,37 @@ Leerjaar 2 staat in het teken van professionalisering: studenten leren omgaan me
   </tbody>
 </table>
 
+## Overkoepelende vakken
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="500px">Vak / Onderdeel</th>
+      <th align="center" width="500px">Context / Beschrijving</th>
+      <th align="center" width="500px">Leerling</th>
+      <th align="center" width="500px">Docent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Loopbaan en Burgerschap</td>
+      <td></td>
+      <td></td>
+      <td>–</td>
+    </tr>
+<tr>
+      <td>Nederlands</td>
+      <td></td>
+      <td></td>
+      <td>–</td>
+    </tr>
+<tr>
+      <td>Engels</td>
+      <td></td>
+      <td></td>
+      <td>–</td>
+    </tr>
+  </tbody>
+</table>
 
 # Leerjaar 3 / 4
 Leerjaar 3 en 4 staan in het teken van expertise opbouwen in de verschillende delen van software development. Die doen studenten door middel van projecten en keuzedelen die ze zelf kiezen. Hierna gaan ze op eindstage waarbij de laatste stap wordt gezet naar het bedrijfsleven.
@@ -490,6 +535,23 @@ Leerjaar 3 en 4 staan in het teken van expertise opbouwen in de verschillende de
       </td>
       <td></td>
     </tr>
+<tr>
+      <td>Frameworks</td>
+      <td>
+        • Optie: Keuzedeel - Verdieping Software
+        <br>
+        • Als je het keuzedeel wil afronden maak dan het verslag volgens de template van
+        <a href="files/lesmateriaal/frameworks/Verdieping%20Software%20-%20Bijlage%201%20Format%20verslag.docx">
+          Verdieping Software
+        </a>
+      </td>
+      <td>
+        <a href="files/lesmateriaal/frameworks/Frameworks.pdf">
+          Frameworks
+        </a>
+      </td>
+      <td>–</td>
+    </tr>
   </tbody>
 </table>
 
@@ -541,23 +603,6 @@ Leerjaar 3 en 4 staan in het teken van expertise opbouwen in de verschillende de
         -
         <a href="files/lesmateriaal/sql2/SQL2%20-%20dbBoeken.sql">
           Database
-        </a>
-      </td>
-      <td>–</td>
-    </tr>
-    <tr>
-      <td>Frameworks</td>
-      <td>
-        • Optie: Keuzedeel - Verdieping Software
-        <br>
-        • Als je het keuzedeel wil afronden maak dan het verslag volgens de template van
-        <a href="files/lesmateriaal/frameworks/Verdieping%20Software%20-%20Bijlage%201%20Format%20verslag.docx">
-          Verdieping Software
-        </a>
-      </td>
-      <td>
-        <a href="files/lesmateriaal/frameworks/Frameworks.pdf">
-          Frameworks
         </a>
       </td>
       <td>–</td>
