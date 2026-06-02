@@ -1,6 +1,6 @@
 Bij de ICT Academie hebben we twee stages namelijk:
 * Blokstage, 80 dagen/16 weken – Na het behalen van het eerste schooljaar
-* Eindstage, 100 dagen/20weken – Aan het einde van je studie
+* Eindstage, 100 dagen/20 weken – Aan het einde van je studie
 
 # Belangrijk!
 Communicatie is heel belangrijk. Zorg er voor dat alle partijen op de hoogte zijn van je stage. Dit betekend; je SLB en de BPV-coördinator! Zijn deze twee niet op de hoogte en ben je toch op stage, dan kunnen we je stage afbreken en heb je de uren voor niets gelopen. 
@@ -30,7 +30,7 @@ Door ziekte of vakantie kan het wel eens zijn dat de stage wat langer duurt. Hie
 | Praktijkopleider | aangewezen begeleiding bij het bedrijf                                                                                                   |
 | BPV-begeleider   | aangewezen docent                                                                                                                        |
 | BPV-student      | de persoon die de stage loopt                                                                                                            |
-| BPV-coördinator  | Theo Tromp – [ttromp@novacollege.nl](mailto:ttromp@novacollege.nl)                                                            |
+| BPV-coördinator  | Roy Forster – [rforster@novacollege.nl](mailto:ttromp@novacollege.nl)                                                                    |
 | Accreditatie     | het bedrijf is officieel een stageplaats en voldoet aan voorwaarden van de Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven (SBB) |
 | BPV-overeenkomst | het contract tussen student, bedrijf en school                                                                                           |
 
@@ -75,7 +75,7 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezo
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
 * Aanvraagformulier / Examenafspraken - Proeve van Bekwaamheid
-  * Aanvraagformulier: [25604](files/stages/Aanvraagformulier%20PVB%20EP%20N4%20Software%20developer%2025604.pdf)
+  * Aanvraagformulier: [25604](files/stages/Aanvraagformulier%20PVB%20EP%20N4%20Software%20developer%2025604.pdf), [25998](files/stages/Aanvraagform%20Goedkeuring%20PvB%20(2026).doc)
   * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx), [25998](files/stages/Examenafspraken%2025998.docx)
 * Proeve van Bekwaamheid verslag
   * Template:  [25604](files/stages/Verslagtemplate%2025604.docx), [25998](files/stages/Verslagtemplate%2025998.docx)
