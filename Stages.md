@@ -75,11 +75,11 @@ Tijdens de stage komt de aangewezen stagedocent/BPV begeleider je drie keer bezo
 ## Verplichtingen
 Voor deze stage moet je de volgende documenten opleveren:
 * Aanvraagformulier / Examenafspraken - Proeve van Bekwaamheid
-  * Aanvraagformulier: [25604 / 25998](files/stages/Aanvraagform%20Goedkeuring%20PvB%20(2026).doc)
+  * Aanvraagformulier: [Algemeen](files/stages/Aanvraagform%20Goedkeuring%20PvB%20(2026).doc)
   * Examenafspraken: [25604](files/stages/Examenafspraken%20SD_SD20-PE1_B1-K1-2_2v3.docx), [25998](files/stages/Examenafspraken%2025998.docx)
 * Proeve van Bekwaamheid verslag
   * Template:  [25604](files/stages/Verslagtemplate%2025604.docx), [25998](files/stages/Verslagtemplate%2025998.docx)
-* Tussentijdse beoordeling & eindbeoordeling - [25604](files/stages/BeoordelingBPV_N4_02.pdf), [25998](files/stages/BeoordelingBPV%2025998.pdf)
+* Eindbeoordeling BPV: [Algemeen](files/stages/Eindbeoordelingsformulier%20bpv%20Techniek%20versie%20juni%202024.pdf)
 * Urenverantwoording - zie hiervoor het [bijgevoegde](files/stages/Urenverantwoordingsstaat%20200615%20universeel.pdf) document
 * BPV-verslag – Zie hiervoor het [bijgevoegde](files/stages/Handleiding%20BPV%20verslag.pdf) bestand
 
