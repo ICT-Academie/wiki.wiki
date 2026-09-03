@@ -6,12 +6,12 @@
 Leerjaar 1 staat in het teken van oriënteren binnen software development en de basisvaardigheden ontwikkelen van een IT-professional. Dit leerjaar is onderverdeeld in 4 thema's.
 
 ## Thema 1: Websites
-| Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
-|-----------------|----------|--------|--------|
-| HTML | | [Openen](https://html.leverhet.in/) | – |
-| Database Basisbegrippen | | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/db-basisbegrippen.pdf) | – |
-| JavaScript |  |[Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf) | – |
-| Thema project: Websites bouwen | | |
+| Vak / Onderdeel | Context / Beschrijving| Leerling                                                                    | Docent |
+|-----------------|----------|-----------------------------------------------------------------------------|--------|
+| HTML | | [Openen](https://html.leverhet.in/)                                         | – |
+| Database Basisbegrippen | | [Reader](files/reader/DB_basisbegrippen_v2.pdf)                             | – |
+| JavaScript |  | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf) | – |
+| Thema project: Websites bouwen | |                                                                             |
 
 ## Thema 2: Applicaties met databases
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
