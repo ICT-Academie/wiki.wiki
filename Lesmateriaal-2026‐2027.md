@@ -94,7 +94,7 @@ Leerjaar 3 en 4 staan in het teken van expertise opbouwen in de verschillende de
 # Nog te sorteren
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
 |-----------------|----------|--------|--------|
-| Normaliseren / Database Ontwerp | Om de twee opdrachten bij je docent langsgaan, dit om te voorkomen dat je **al** je werk opnieuw moet doen. |[Normaliseren / Database Ontwerp](files/reader/Normaliseren%20-%20Theorie.pdf) - [Opdrachten](files/reader/Normaliseren%20-%20Opdrachten.pdf) - [Cheatsheet](files/reader/Normaliseren%20-%20Cheatsheet.pdf) | – |
+| Normaliseren / Database Ontwerp | Om de twee opdrachten bij je docent langsgaan, dit om te voorkomen dat je **al** je werk opnieuw moet doen. | [ICT-Academie/Database-Ontwerp](https://github.com/ICT-Academie/Database-Ontwerp/tree/main) - [Reader](files/reader/Normaliseren%20-%20Theorie.pdf) | – |
 | SQL 2 | Voordat je begint met deze opdrachten moet je **Normaliseren** afgerond hebben. | [SQL 2](files/reader/SQL2%20-%20Reader.pdf) - [Database](files/lesmateriaal/sql2/SQL2%20-%20dbBoeken.sql) | – |
 | Frameworks |  • Optie: Keuzedeel - Verdieping Software <br> • Als je het keuzedeel wil afronden maak dan het verslag volgens de template van [Verdieping Software](files/lesmateriaal/frameworks/Verdieping%20Software%20-%20Bijlage%201%20Format%20verslag.docx) | [Frameworks](files/lesmateriaal/frameworks/Frameworks.pdf) | – |
 
