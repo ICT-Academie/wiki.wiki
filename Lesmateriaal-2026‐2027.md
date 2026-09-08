@@ -8,7 +8,7 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
 | HTML                           |                        | [Openen](https://html.leverhet.in/) - [Handleiding](files/lesmateriaal/html/Studentenhandleiding_HTML_CSS.pdf)                                             | - |
 | Database Basisbegrippen        |                        | [Reader](files/reader/DB_basisbegrippen_v2.pdf)                                 | –             |
 | JavaScript                     |                        | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf) | –             |
-| Thema project: Websites bouwen |                        |                                                                                 |
+| Thema project: Websites bouwen |                        | [Openen](https://project.leverhet.in) - [Handleiding](files/lesmateriaal/project_thema_1/Opdracht_Studenten_Project_API.pdf)                                                                                |
 
 ## Thema 2: Applicaties met databases
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
