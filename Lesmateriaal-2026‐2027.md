@@ -3,12 +3,15 @@
 Leerjaar 1 staat in het teken van oriënteren binnen software development en de basisvaardigheden ontwikkelen van een IT-professional. Dit leerjaar is onderverdeeld in 4 thema's.
 
 ## Thema 1: Websites
-| Vak / Onderdeel                | Context / Beschrijving | Leerling                                                                        | Docent        |
-|--------------------------------|------------------------|---------------------------------------------------------------------------------|---------------|
-| HTML                           |                        | [Openen](https://html.leverhet.in/) - [Handleiding](files/lesmateriaal/html/Studentenhandleiding_HTML_CSS.pdf)                                             | - |
-| Database Basisbegrippen        |                        | [Reader](files/reader/DB_basisbegrippen_v2.pdf)                                 | –             |
-| JavaScript                     |                        | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf) | –             |
-| Thema project: Websites bouwen |                        | [Openen](https://project.leverhet.in) - [Handleiding](files/lesmateriaal/project_thema_1/Opdracht_Studenten_Project_API.pdf)                                                                                |
+| Vak / Onderdeel                | Context / Beschrijving | Leerling                                                                                                                     | Docent |
+|--------------------------------|------------------------|------------------------------------------------------------------------------------------------------------------------------|--------|
+| HTML                           |                        | [Openen](https://html.leverhet.in/) - [Handleiding](files/lesmateriaal/html/Studentenhandleiding_HTML_CSS.pdf)               | -      |
+| Database Basisbegrippen        |                        | [Reader](files/reader/DB_basisbegrippen_v2.pdf)                                                                              | –      |
+| JavaScript                     |                        | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)                                              | –      |
+| Thema project: Websites bouwen |                        | [Openen](https://project.leverhet.in) - [Handleiding](files/lesmateriaal/project_thema_1/Opdracht_Studenten_Project_API.pdf) | |
+| Projectleer                    |                        | [Lesplan](files/lesmateriaal/projectleer/Lesplan_Projectleer.pdf) - [W01](files/lesmateriaal/projectleer/Week_01_Wat_is_een_project_.pdf) [W02](files/lesmateriaal/projectleer/Week_02_Projectfasen.pdf) [W03](files/lesmateriaal/projectleer/Week_03_Rollen_in_een_project.pdf) [W04](files/lesmateriaal/projectleer/Week_04_SMART_doelen.pdf)    | |
+
+
 
 ## Thema 2: Applicaties met databases
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
