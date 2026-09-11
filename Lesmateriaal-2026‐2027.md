@@ -9,7 +9,7 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
 | Database Basisbegrippen        |                        | [Reader](files/reader/DB_basisbegrippen_v2.pdf)                                                                              | –      |
 | JavaScript                     |                        | [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/javascript.pdf)                                              | –      |
 | Thema project: Websites bouwen |                        | [Openen](https://project.leverhet.in) - [Handleiding](files/lesmateriaal/project_thema_1/Opdracht_Studenten_Project_API.pdf) | |
-| Projectleer                    |                        | [Lesplan](files/lesmateriaal/projectleer/Lesplan_Projectleer.pdf) - [W01](files/lesmateriaal/projectleer/Week_01_Wat_is_een_project_.pdf) [W02](files/lesmateriaal/projectleer/Week_02_Projectfasen.pdf) [W03](files/lesmateriaal/projectleer/Week_03_Rollen_in_een_project.pdf) [W04](files/lesmateriaal/projectleer/Week_04_SMART_doelen.pdf)    | |
+| Projectleer                    |                        | [Lesplan](files/lesmateriaal/projectleer/Lesplan_Projectleer.pdf) - [Naslagwerk - Periode 1](files/lesmateriaal/projectleer/Naslagwerk_Projectleer_Periode_1.pdf)    | |
 
 
 
