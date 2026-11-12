@@ -17,7 +17,7 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
 |-----------------|----------|--------|--------|
 | Python Basis | | – | – |
-| Programmeren Basis | | [Reader](https://github.com/ICT-Academie/wiki/wiki/files/reader/Programmeren%20Basis%20-%20C%23.pdf) | – |
+| Programmeren Basis | | [Reader](files/lesmateriaal/c_sharp/Programmeren_Basis_C#.pdf) | – |
 | SQL 1 | | [SQL Fullstack](https://github.com/ICT-Academie/SQL-Fullstack)
 | Thema project: database applicaties bouwen | | |
 
