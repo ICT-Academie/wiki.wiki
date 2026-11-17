@@ -52,7 +52,7 @@ Leerjaar 2 staat in het teken van professionalisering: studenten leren omgaan me
 |-----------------|----------|--------|--------|
 | Procesanalyse | Om de twee opdrachten bij je docent langsgaan, dit om te voorkomen dat je **al** je werk opnieuw moet doen. |[Hoofdstuk 5](files/reader/bijlagen/Applicatie-%20en%20mediaontwikkelaar%20-%20Hoofdstuk%205.pdf) - [Hoofdstuk 6](files/reader/bijlagen/Applicatie-%20en%20mediaontwikkelaar%20-%20Hoofdstuk%206.pdf) | – |
 | Security / Wet en regelgeving |  |  | – |
-| Object Orientatie | | – | – |
+| Object Oriented Programming (OOP) | Leer objectgeoriënteerd programmeren met C#. Werk met klassen, objecten, eigenschappen en methoden. | [OOP Opdrachten](https://github.com/ICT-Academie/OOP/tree/main) | – |
 ## Thema 6: Mobile applicaties
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
 |-----------------|----------|--------|--------|
