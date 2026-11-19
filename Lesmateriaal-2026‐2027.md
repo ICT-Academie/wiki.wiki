@@ -14,12 +14,12 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
 
 
 ## Thema 2: Applicaties met databases
-| Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
-|-----------------|----------|--------|--------|
-| Python Basis | | [Reader](files/lesmateriaal/python/Python_Basis_Reader.pdf) | – |
-| Programmeren Basis | | [Reader](files/lesmateriaal/c_sharp/Programmeren_Basis_C-Sharp.pdf) | – |
-| SQL 1 | | [SQL Fullstack](https://github.com/ICT-Academie/SQL-Fullstack)
-| Thema project: database applicaties bouwen | | |
+| Vak / Onderdeel                            | Context / Beschrijving | Leerling                                                            | Docent |
+|--------------------------------------------|------------------------|---------------------------------------------------------------------|--------|
+| Python Basis                               |                        | [Reader](files/lesmateriaal/python/Python_Basis_Reader.pdf)         | –      |
+| Programmeren Basis                         |                        | [Reader](files/lesmateriaal/c_sharp/Programmeren_Basis_C-Sharp.pdf) | –      |
+| SQL 1                                      |                        | [SQL Fullstack](https://github.com/ICT-Academie/SQL-Fullstack)      
+| Thema project: database applicaties bouwen |                        | [Reader](files/lesmateriaal/project_thema_2/Project_Hoger_Lager_Taalneutraal.pdf                                                                    |
 
 ## Thema 3: Webdevelopment
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
