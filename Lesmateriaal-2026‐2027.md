@@ -40,7 +40,7 @@ Leerjaar 1 staat in het teken van oriënteren binnen software development en de 
 | Vak / Onderdeel | Context / Beschrijving| Leerling | Docent |
 |-----------------|----------|--------|--------|
 | Project ontwikkeling| |  | – |
-| Versie Beheer  || [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf) | – |
+| Versie Beheer  || [Opdracht Periode 2](https://github.com/ICT-Academie/Versiebeheer/tree/main) - [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf) | – |
 | Loopbaan en Burgerschap  || [Reader](https://github.com/ICT-Academie/readers/blob/main/dist/versie-beheer.pdf) | – |
 
 
